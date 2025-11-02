@@ -20,10 +20,6 @@ def oil_painting_pipeline(img: np.ndarray, brush=7, dyn_ratio=15) -> np.ndarray:
     return rgb
 
 
-# ==============================
-# Dispatcher
-# ==============================
-STYLES = ["Oil Painting"]
 
 def run_pipeline(img, o_brush, o_dyn):
     if img is None:
